@@ -1,0 +1,122 @@
+/* General Body */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f4f7f9;
+    color: #333;
+}
+
+/* Navbar */
+.navbar {
+    background: linear-gradient(135deg, #4e54c8, #8f94fb);
+    color: white;
+    padding: 1rem;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+.navbar .navbar-brand {
+    font-weight: 600;
+    font-size: 1.5rem;
+}
+.navbar a.btn {
+    font-weight: 500;
+}
+
+/* Buttons */
+.btn-primary {
+    background: linear-gradient(45deg, #6a11cb, #2575fc);
+    border: none;
+    transition: all 0.3s ease;
+}
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+.btn-success {
+    background: linear-gradient(45deg, #43e97b, #38f9d7);
+    border: none;
+}
+.btn-info {
+    background: linear-gradient(45deg, #30cfd0, #330867);
+    border: none;
+}
+.btn-warning {
+    background: linear-gradient(45deg, #f7971e, #ffd200);
+    border: none;
+}
+
+/* Cards */
+.card {
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+}
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 25px rgba(0,0,0,0.15);
+}
+
+/* Tables */
+.table thead.table-primary th {
+    background: linear-gradient(135deg, #4e54c8, #8f94fb);
+    color: white;
+    border: none;
+}
+.table tbody tr:hover {
+    background: rgba(78, 84, 200, 0.05);
+}
+
+/* Badges */
+.badge.bg-success {
+    background: linear-gradient(135deg, #43e97b, #38f9d7);
+    font-weight: 600;
+}
+.badge.bg-danger {
+    background: linear-gradient(135deg, #ff416c, #ff4b2b);
+    font-weight: 600;
+}
+
+/* Headings */
+h3, h4, h5 {
+    font-weight: 600;
+}
+
+/* Invoice Table */
+#printArea table {
+    border-radius: 10px;
+    overflow: hidden;
+}
+#printArea th, #printArea td {
+    padding: 12px 10px;
+}
+#printArea h4 {
+    color: #4e54c8;
+}
+
+/* Recent Activities */
+.list-group-item {
+    border-radius: 8px;
+    transition: all 0.2s ease;
+}
+.list-group-item:hover {
+    background: rgba(78, 84, 200, 0.05);
+}
+
+/* Responsive Table Scroll */
+.table-responsive {
+    overflow-x: auto;
+}
+
+/* Footer */
+footer {
+    padding: 1rem;
+    text-align: center;
+    background: #fff;
+    margin-top: 2rem;
+    border-top: 1px solid #eee;
+}
+
+/* Print adjustments */
+@media print {
+    .btn, footer, nav {
+        display: none;
+    }
+}
